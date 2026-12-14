@@ -1,0 +1,838 @@
+[
+    {
+        "id": 3,
+        "name": "Maize (Spring)",
+        "total_days": 140,
+        "notes": "Spring maize, Punjab: sown mid-January to end of February (Punjab Agriculture Department) or first week of February to first week of March (Dawn). Day 0 = sowing date. Stage lengths from FAO-56 Table 11, maize (grain) planted Dec/Jan in an arid climate (25/40/45/30 days). Autumn maize (sown late July to mid-August) is not modelled separately.",
+        "stages": [
+            {
+                "id": 14,
+                "name": "Initial (emergence and early growth)",
+                "stage_order": 1,
+                "start_day": 0,
+                "end_day": 24,
+                "source": "FAO-56 Table 11, maize (grain), planted Dec/Jan, arid climate: 25/40/45/30 days. FAO Irrigation and Drainage Paper 56 (Allen et al., 1998), Table 11 - lengths of crop development stages. https://www.fao.org/4/x0490e/x0490e0b.htm",
+                "irrigation_rule": {
+                    "id": 14,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": null,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for maize (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (maize, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm No calendar irrigation in the initial stage: first irrigation 3-4 weeks after sowing (Agriculture Department Sindh, crop irrigation guidance: maize needs 6-8 irrigations, the first 3-4 weeks after sowing; sugarcane needs 30-33 irrigations, every 15 days in winter and weekly in summer. https://agri.sindh.gov.pk/irrigation)."
+                },
+                "fertilizer_rules": [
+                    {
+                        "id": 25,
+                        "soil_fertility": "any",
+                        "fertilizer_name": "DAP (18-46-0)",
+                        "rate_kg_per_ha": 247.1,
+                        "apply_on_day": 0,
+                        "instructions": "At sowing: 2 bags per acre (medium-fertile land). Adjust after a soil test.",
+                        "source": "Punjab Agriculture Department advice for spring maize, medium-fertile land (Business Recorder, 30 Jan 2010): 2 bags DAP + 2 bags potassium sulphate at sowing; 1 bag urea at about 1 foot; 1 bag at 2.5-3 feet; 1.5 bags at flowering. https://fp.brecorder.com/2010/01/201001301014055 Converted: 1 bag = 50 kg, 1 kg/acre = 2.47105 kg/ha. Day numbers for the urea doses are approximate; the crop height is the real cue."
+                    },
+                    {
+                        "id": 26,
+                        "soil_fertility": "any",
+                        "fertilizer_name": "SOP (potassium sulphate, 0-0-50)",
+                        "rate_kg_per_ha": 247.1,
+                        "apply_on_day": 0,
+                        "instructions": "At sowing: 2 bags per acre (medium-fertile land).",
+                        "source": "Punjab Agriculture Department advice for spring maize, medium-fertile land (Business Recorder, 30 Jan 2010): 2 bags DAP + 2 bags potassium sulphate at sowing; 1 bag urea at about 1 foot; 1 bag at 2.5-3 feet; 1.5 bags at flowering. https://fp.brecorder.com/2010/01/201001301014055 Converted: 1 bag = 50 kg, 1 kg/acre = 2.47105 kg/ha. Day numbers for the urea doses are approximate; the crop height is the real cue."
+                    }
+                ]
+            },
+            {
+                "id": 15,
+                "name": "Development (vegetative growth)",
+                "stage_order": 2,
+                "start_day": 25,
+                "end_day": 64,
+                "source": "FAO-56 Table 11, maize (grain), planted Dec/Jan, arid climate: 25/40/45/30 days. FAO Irrigation and Drainage Paper 56 (Allen et al., 1998), Table 11 - lengths of crop development stages. https://www.fao.org/4/x0490e/x0490e0b.htm",
+                "irrigation_rule": {
+                    "id": 15,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": 12,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for maize (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (maize, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm Interval 12 days = middle of the 10-15 day interval in Dawn, 'Maize: cereal with a variety of uses' (12 Mar 2007): irrigation every 10-15 days, 6-9 irrigations in all; spring maize sown 1st week Feb to 1st week Mar. https://www.dawn.com/news/236949"
+                },
+                "fertilizer_rules": [
+                    {
+                        "id": 27,
+                        "soil_fertility": "any",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 123.6,
+                        "apply_on_day": 25,
+                        "instructions": "When the crop is about 1 foot tall: 1 bag per acre.",
+                        "source": "Punjab Agriculture Department advice for spring maize, medium-fertile land (Business Recorder, 30 Jan 2010): 2 bags DAP + 2 bags potassium sulphate at sowing; 1 bag urea at about 1 foot; 1 bag at 2.5-3 feet; 1.5 bags at flowering. https://fp.brecorder.com/2010/01/201001301014055 Converted: 1 bag = 50 kg, 1 kg/acre = 2.47105 kg/ha. Day numbers for the urea doses are approximate; the crop height is the real cue."
+                    },
+                    {
+                        "id": 28,
+                        "soil_fertility": "any",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 123.6,
+                        "apply_on_day": 45,
+                        "instructions": "When the crop is about 2.5-3 feet tall: 1 bag per acre.",
+                        "source": "Punjab Agriculture Department advice for spring maize, medium-fertile land (Business Recorder, 30 Jan 2010): 2 bags DAP + 2 bags potassium sulphate at sowing; 1 bag urea at about 1 foot; 1 bag at 2.5-3 feet; 1.5 bags at flowering. https://fp.brecorder.com/2010/01/201001301014055 Converted: 1 bag = 50 kg, 1 kg/acre = 2.47105 kg/ha. Day numbers for the urea doses are approximate; the crop height is the real cue."
+                    }
+                ]
+            },
+            {
+                "id": 16,
+                "name": "Mid-season (tasseling, silking, grain filling)",
+                "stage_order": 3,
+                "start_day": 65,
+                "end_day": 109,
+                "source": "FAO-56 Table 11, maize (grain), planted Dec/Jan, arid climate: 25/40/45/30 days. FAO Irrigation and Drainage Paper 56 (Allen et al., 1998), Table 11 - lengths of crop development stages. https://www.fao.org/4/x0490e/x0490e0b.htm",
+                "irrigation_rule": {
+                    "id": 16,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": 12,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for maize (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (maize, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm Interval 12 days = middle of the 10-15 day interval in Dawn, 'Maize: cereal with a variety of uses' (12 Mar 2007): irrigation every 10-15 days, 6-9 irrigations in all; spring maize sown 1st week Feb to 1st week Mar. https://www.dawn.com/news/236949"
+                },
+                "fertilizer_rules": [
+                    {
+                        "id": 29,
+                        "soil_fertility": "any",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 185.3,
+                        "apply_on_day": 65,
+                        "instructions": "At flowering (tasseling): 1.5 bags per acre.",
+                        "source": "Punjab Agriculture Department advice for spring maize, medium-fertile land (Business Recorder, 30 Jan 2010): 2 bags DAP + 2 bags potassium sulphate at sowing; 1 bag urea at about 1 foot; 1 bag at 2.5-3 feet; 1.5 bags at flowering. https://fp.brecorder.com/2010/01/201001301014055 Converted: 1 bag = 50 kg, 1 kg/acre = 2.47105 kg/ha. Day numbers for the urea doses are approximate; the crop height is the real cue."
+                    }
+                ]
+            },
+            {
+                "id": 17,
+                "name": "Late season (maturity)",
+                "stage_order": 4,
+                "start_day": 110,
+                "end_day": 139,
+                "source": "FAO-56 Table 11, maize (grain), planted Dec/Jan, arid climate: 25/40/45/30 days. FAO Irrigation and Drainage Paper 56 (Allen et al., 1998), Table 11 - lengths of crop development stages. https://www.fao.org/4/x0490e/x0490e0b.htm",
+                "irrigation_rule": {
+                    "id": 17,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": null,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for maize (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (maize, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm No calendar irrigation in the late season (prototype choice); soil moisture decides."
+                },
+                "fertilizer_rules": []
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Rice (Basmati)",
+        "total_days": 115,
+        "notes": "Transplanted basmati rice, Punjab. Day 0 = TRANSPLANTING date (enter the transplanting date as the field's planting date). Nursery is sown 1-25 June; Super Basmati is listed at 115 days to maturity (RRI Kala Shah Kaku), taken here as counted from transplanting. The 115 days are split into the four FAO-56 stages in FAO's rice proportions (30:30:60:30) because no Pakistani stage-length table was found.",
+        "stages": [
+            {
+                "id": 10,
+                "name": "Initial (establishment)",
+                "stage_order": 1,
+                "start_day": 0,
+                "end_day": 22,
+                "source": "Total 115 days after transplanting: Agriculture Department Punjab - Rice Research Institute Kala Shah Kaku variety list: Super Basmati, sowing 1-25 June, maturity 115 days. https://agripunjab.punjab.gov.pk/node/9621 | Split in FAO-56 rice proportions 30:30:60:30 -> 23/23/46/23 days: FAO Irrigation and Drainage Paper 56 (Allen et al., 1998), Table 11 - lengths of crop development stages. https://www.fao.org/4/x0490e/x0490e0b.htm | Panicle initiation 35-40 days after transplanting (inside the development stage): FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm",
+                "irrigation_rule": {
+                    "id": 10,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 80.0,
+                    "moisture_min_pct": 70.0,
+                    "moisture_target_pct": 95.0,
+                    "interval_days": null,
+                    "water_mm": 50.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.2 for rice (FAO-56 footnote: 0.20 of saturation) (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 50 mm = about 2 inches of standing water: Agriculture Department advisory (APP, 10 Jul 2026): transplant into 1-1.5 inch standing water, keep about 2 inches in the first week and not more than 3 inches. https://www.app.com.pk/?p=1242959 No calendar interval: rice is kept near saturation, so soil moisture decides."
+                },
+                "fertilizer_rules": [
+                    {
+                        "id": 13,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "DAP (18-46-0)",
+                        "rate_kg_per_ha": 145.7,
+                        "apply_on_day": 0,
+                        "instructions": "Before transplanting: work into the puddled soil with the SOP and first urea dose. Supplies 67.0 kg P2O5 and 26.2 kg N per ha.",
+                        "source": "FAO 2004 Table 4, paddy Punjab: N 75-160, P2O5 67, K2O 60 kg/ha. Timing: P, K and half of N before transplanting (worked into the mud, not into standing water); other half at panicle initiation, 35-40 days after transplanting. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 14,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "SOP (potassium sulphate, 0-0-50)",
+                        "rate_kg_per_ha": 120.0,
+                        "apply_on_day": 0,
+                        "instructions": "Before transplanting, with the DAP. Supplies 60.0 kg K2O per ha.",
+                        "source": "FAO 2004 Table 4, paddy Punjab: N 75-160, P2O5 67, K2O 60 kg/ha. Timing: P, K and half of N before transplanting (worked into the mud, not into standing water); other half at panicle initiation, 35-40 days after transplanting. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 15,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 24.5,
+                        "apply_on_day": 0,
+                        "instructions": "Before transplanting: first half of the nitrogen (37.5 kg N/ha) minus the N already in the DAP. Work into the mud, not into standing water.",
+                        "source": "FAO 2004 Table 4, paddy Punjab: N 75-160, P2O5 67, K2O 60 kg/ha. Timing: P, K and half of N before transplanting (worked into the mud, not into standing water); other half at panicle initiation, 35-40 days after transplanting. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 17,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "DAP (18-46-0)",
+                        "rate_kg_per_ha": 145.7,
+                        "apply_on_day": 0,
+                        "instructions": "Before transplanting: work into the puddled soil with the SOP and first urea dose. Supplies 67.0 kg P2O5 and 26.2 kg N per ha.",
+                        "source": "FAO 2004 Table 4, paddy Punjab: N 75-160, P2O5 67, K2O 60 kg/ha. Timing: P, K and half of N before transplanting (worked into the mud, not into standing water); other half at panicle initiation, 35-40 days after transplanting. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 18,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "SOP (potassium sulphate, 0-0-50)",
+                        "rate_kg_per_ha": 120.0,
+                        "apply_on_day": 0,
+                        "instructions": "Before transplanting, with the DAP. Supplies 60.0 kg K2O per ha.",
+                        "source": "FAO 2004 Table 4, paddy Punjab: N 75-160, P2O5 67, K2O 60 kg/ha. Timing: P, K and half of N before transplanting (worked into the mud, not into standing water); other half at panicle initiation, 35-40 days after transplanting. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 19,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 70.7,
+                        "apply_on_day": 0,
+                        "instructions": "Before transplanting: first half of the nitrogen (58.8 kg N/ha) minus the N already in the DAP. Work into the mud, not into standing water.",
+                        "source": "FAO 2004 Table 4, paddy Punjab: N 75-160, P2O5 67, K2O 60 kg/ha. Timing: P, K and half of N before transplanting (worked into the mud, not into standing water); other half at panicle initiation, 35-40 days after transplanting. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 21,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "DAP (18-46-0)",
+                        "rate_kg_per_ha": 145.7,
+                        "apply_on_day": 0,
+                        "instructions": "Before transplanting: work into the puddled soil with the SOP and first urea dose. Supplies 67.0 kg P2O5 and 26.2 kg N per ha.",
+                        "source": "FAO 2004 Table 4, paddy Punjab: N 75-160, P2O5 67, K2O 60 kg/ha. Timing: P, K and half of N before transplanting (worked into the mud, not into standing water); other half at panicle initiation, 35-40 days after transplanting. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 22,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "SOP (potassium sulphate, 0-0-50)",
+                        "rate_kg_per_ha": 120.0,
+                        "apply_on_day": 0,
+                        "instructions": "Before transplanting, with the DAP. Supplies 60.0 kg K2O per ha.",
+                        "source": "FAO 2004 Table 4, paddy Punjab: N 75-160, P2O5 67, K2O 60 kg/ha. Timing: P, K and half of N before transplanting (worked into the mud, not into standing water); other half at panicle initiation, 35-40 days after transplanting. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 23,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 116.9,
+                        "apply_on_day": 0,
+                        "instructions": "Before transplanting: first half of the nitrogen (80.0 kg N/ha) minus the N already in the DAP. Work into the mud, not into standing water.",
+                        "source": "FAO 2004 Table 4, paddy Punjab: N 75-160, P2O5 67, K2O 60 kg/ha. Timing: P, K and half of N before transplanting (worked into the mud, not into standing water); other half at panicle initiation, 35-40 days after transplanting. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    }
+                ]
+            },
+            {
+                "id": 11,
+                "name": "Development (tillering to panicle initiation)",
+                "stage_order": 2,
+                "start_day": 23,
+                "end_day": 45,
+                "source": "Total 115 days after transplanting: Agriculture Department Punjab - Rice Research Institute Kala Shah Kaku variety list: Super Basmati, sowing 1-25 June, maturity 115 days. https://agripunjab.punjab.gov.pk/node/9621 | Split in FAO-56 rice proportions 30:30:60:30 -> 23/23/46/23 days: FAO Irrigation and Drainage Paper 56 (Allen et al., 1998), Table 11 - lengths of crop development stages. https://www.fao.org/4/x0490e/x0490e0b.htm | Panicle initiation 35-40 days after transplanting (inside the development stage): FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm",
+                "irrigation_rule": {
+                    "id": 11,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 80.0,
+                    "moisture_min_pct": 70.0,
+                    "moisture_target_pct": 95.0,
+                    "interval_days": null,
+                    "water_mm": 50.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.2 for rice (FAO-56 footnote: 0.20 of saturation) (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 50 mm = about 2 inches of standing water: Agriculture Department advisory (APP, 10 Jul 2026): transplant into 1-1.5 inch standing water, keep about 2 inches in the first week and not more than 3 inches. https://www.app.com.pk/?p=1242959 No calendar interval: rice is kept near saturation, so soil moisture decides."
+                },
+                "fertilizer_rules": [
+                    {
+                        "id": 16,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 81.5,
+                        "apply_on_day": 35,
+                        "instructions": "At panicle initiation (35-40 days after transplanting): second half of the nitrogen (37.5 kg N/ha). Apply on dry soil, then flood-irrigate.",
+                        "source": "FAO 2004 Table 4, paddy Punjab: N 75-160, P2O5 67, K2O 60 kg/ha. Timing: P, K and half of N before transplanting (worked into the mud, not into standing water); other half at panicle initiation, 35-40 days after transplanting. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 20,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 127.7,
+                        "apply_on_day": 35,
+                        "instructions": "At panicle initiation (35-40 days after transplanting): second half of the nitrogen (58.8 kg N/ha). Apply on dry soil, then flood-irrigate.",
+                        "source": "FAO 2004 Table 4, paddy Punjab: N 75-160, P2O5 67, K2O 60 kg/ha. Timing: P, K and half of N before transplanting (worked into the mud, not into standing water); other half at panicle initiation, 35-40 days after transplanting. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 24,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 173.9,
+                        "apply_on_day": 35,
+                        "instructions": "At panicle initiation (35-40 days after transplanting): second half of the nitrogen (80.0 kg N/ha). Apply on dry soil, then flood-irrigate.",
+                        "source": "FAO 2004 Table 4, paddy Punjab: N 75-160, P2O5 67, K2O 60 kg/ha. Timing: P, K and half of N before transplanting (worked into the mud, not into standing water); other half at panicle initiation, 35-40 days after transplanting. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    }
+                ]
+            },
+            {
+                "id": 12,
+                "name": "Mid-season (booting, flowering, grain filling)",
+                "stage_order": 3,
+                "start_day": 46,
+                "end_day": 91,
+                "source": "Total 115 days after transplanting: Agriculture Department Punjab - Rice Research Institute Kala Shah Kaku variety list: Super Basmati, sowing 1-25 June, maturity 115 days. https://agripunjab.punjab.gov.pk/node/9621 | Split in FAO-56 rice proportions 30:30:60:30 -> 23/23/46/23 days: FAO Irrigation and Drainage Paper 56 (Allen et al., 1998), Table 11 - lengths of crop development stages. https://www.fao.org/4/x0490e/x0490e0b.htm | Panicle initiation 35-40 days after transplanting (inside the development stage): FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm",
+                "irrigation_rule": {
+                    "id": 12,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 80.0,
+                    "moisture_min_pct": 70.0,
+                    "moisture_target_pct": 95.0,
+                    "interval_days": null,
+                    "water_mm": 50.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.2 for rice (FAO-56 footnote: 0.20 of saturation) (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 50 mm = about 2 inches of standing water: Agriculture Department advisory (APP, 10 Jul 2026): transplant into 1-1.5 inch standing water, keep about 2 inches in the first week and not more than 3 inches. https://www.app.com.pk/?p=1242959 No calendar interval: rice is kept near saturation, so soil moisture decides."
+                },
+                "fertilizer_rules": []
+            },
+            {
+                "id": 13,
+                "name": "Late season (ripening)",
+                "stage_order": 4,
+                "start_day": 92,
+                "end_day": 114,
+                "source": "Total 115 days after transplanting: Agriculture Department Punjab - Rice Research Institute Kala Shah Kaku variety list: Super Basmati, sowing 1-25 June, maturity 115 days. https://agripunjab.punjab.gov.pk/node/9621 | Split in FAO-56 rice proportions 30:30:60:30 -> 23/23/46/23 days: FAO Irrigation and Drainage Paper 56 (Allen et al., 1998), Table 11 - lengths of crop development stages. https://www.fao.org/4/x0490e/x0490e0b.htm | Panicle initiation 35-40 days after transplanting (inside the development stage): FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm",
+                "irrigation_rule": {
+                    "id": 13,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 80.0,
+                    "moisture_min_pct": 70.0,
+                    "moisture_target_pct": 95.0,
+                    "interval_days": null,
+                    "water_mm": 50.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.2 for rice (FAO-56 footnote: 0.20 of saturation) (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 50 mm = about 2 inches of standing water: Agriculture Department advisory (APP, 10 Jul 2026): transplant into 1-1.5 inch standing water, keep about 2 inches in the first week and not more than 3 inches. https://www.app.com.pk/?p=1242959 No calendar interval: rice is kept near saturation, so soil moisture decides."
+                },
+                "fertilizer_rules": []
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Sugarcane",
+        "total_days": 360,
+        "notes": "Sugarcane plant crop. Day 0 = planting date. Spring planting mid-February to end of March, autumn planting early September to mid-October (Agriculture Department Sindh). Growth phases from Technology Times (Pakistan). Fertilizer split days assume spring planting around early March.",
+        "stages": [
+            {
+                "id": 18,
+                "name": "Germination and establishment",
+                "stage_order": 1,
+                "start_day": 0,
+                "end_day": 44,
+                "source": "Technology Times (Pakistan), sugarcane growth phases: germination to 30-35 days, tillering 45-120, grand growth 120-270, maturity and ripening 270-360 days after planting. https://technologytimes.pk/?p=37498 | Days 36-44 (between end of germination and start of tillering) are kept in the first stage.",
+                "irrigation_rule": {
+                    "id": 18,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 35.0,
+                    "moisture_min_pct": 25.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": 15,
+                    "water_mm": 121.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.65 for sugarcane (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 121 mm = p 0.65 x 155 mm/m (loam) x 1.2 m root depth (sugarcane, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm Interval from Agriculture Department Sindh, crop irrigation guidance: maize needs 6-8 irrigations, the first 3-4 weeks after sowing; sugarcane needs 30-33 irrigations, every 15 days in winter and weekly in summer. https://agri.sindh.gov.pk/irrigation Stage-to-season mapping assumes spring planting (Feb-Mar): germination in the cooler months (15 days), tillering and grand growth in summer (7 days), maturity in winter (15 days)."
+                },
+                "fertilizer_rules": [
+                    {
+                        "id": 30,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "DAP (18-46-0)",
+                        "rate_kg_per_ha": 130.4,
+                        "apply_on_day": 0,
+                        "instructions": "At planting, in the furrows below the setts. Supplies 60.0 kg P2O5 and 23.5 kg N per ha.",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 31,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "SOP (potassium sulphate, 0-0-50)",
+                        "rate_kg_per_ha": 120.0,
+                        "apply_on_day": 0,
+                        "instructions": "At planting, in the furrows below the setts. Supplies 60.0 kg K2O per ha.",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 32,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 72.1,
+                        "apply_on_day": 0,
+                        "instructions": "At planting: first third of the nitrogen (56.7 kg N/ha) minus the N already in the DAP.",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 35,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "DAP (18-46-0)",
+                        "rate_kg_per_ha": 184.8,
+                        "apply_on_day": 0,
+                        "instructions": "At planting, in the furrows below the setts. Supplies 85.0 kg P2O5 and 33.3 kg N per ha.",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 36,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "SOP (potassium sulphate, 0-0-50)",
+                        "rate_kg_per_ha": 180.0,
+                        "apply_on_day": 0,
+                        "instructions": "At planting, in the furrows below the setts. Supplies 90.0 kg K2O per ha.",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 37,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 87.1,
+                        "apply_on_day": 0,
+                        "instructions": "At planting: first third of the nitrogen (73.3 kg N/ha) minus the N already in the DAP.",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 40,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "DAP (18-46-0)",
+                        "rate_kg_per_ha": 239.1,
+                        "apply_on_day": 0,
+                        "instructions": "At planting, in the furrows below the setts. Supplies 110.0 kg P2O5 and 43.0 kg N per ha.",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 41,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "SOP (potassium sulphate, 0-0-50)",
+                        "rate_kg_per_ha": 240.0,
+                        "apply_on_day": 0,
+                        "instructions": "At planting, in the furrows below the setts. Supplies 120.0 kg K2O per ha.",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 42,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 102.1,
+                        "apply_on_day": 0,
+                        "instructions": "At planting: first third of the nitrogen (90.0 kg N/ha) minus the N already in the DAP.",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 33,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 123.2,
+                        "apply_on_day": 30,
+                        "instructions": "In April: second third of the nitrogen (56.7 kg N/ha).",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 38,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 159.4,
+                        "apply_on_day": 30,
+                        "instructions": "In April: second third of the nitrogen (73.3 kg N/ha).",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 43,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 195.7,
+                        "apply_on_day": 30,
+                        "instructions": "In April: second third of the nitrogen (90.0 kg N/ha).",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    }
+                ]
+            },
+            {
+                "id": 19,
+                "name": "Tillering",
+                "stage_order": 2,
+                "start_day": 45,
+                "end_day": 119,
+                "source": "Technology Times (Pakistan), sugarcane growth phases: germination to 30-35 days, tillering 45-120, grand growth 120-270, maturity and ripening 270-360 days after planting. https://technologytimes.pk/?p=37498 | Days 36-44 (between end of germination and start of tillering) are kept in the first stage.",
+                "irrigation_rule": {
+                    "id": 19,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 35.0,
+                    "moisture_min_pct": 25.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": 7,
+                    "water_mm": 121.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.65 for sugarcane (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 121 mm = p 0.65 x 155 mm/m (loam) x 1.2 m root depth (sugarcane, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm Interval from Agriculture Department Sindh, crop irrigation guidance: maize needs 6-8 irrigations, the first 3-4 weeks after sowing; sugarcane needs 30-33 irrigations, every 15 days in winter and weekly in summer. https://agri.sindh.gov.pk/irrigation Stage-to-season mapping assumes spring planting (Feb-Mar): germination in the cooler months (15 days), tillering and grand growth in summer (7 days), maturity in winter (15 days)."
+                },
+                "fertilizer_rules": [
+                    {
+                        "id": 34,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 123.2,
+                        "apply_on_day": 60,
+                        "instructions": "In May: last third of the nitrogen (56.7 kg N/ha).",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 39,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 159.4,
+                        "apply_on_day": 60,
+                        "instructions": "In May: last third of the nitrogen (73.3 kg N/ha).",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 44,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 195.7,
+                        "apply_on_day": 60,
+                        "instructions": "In May: last third of the nitrogen (90.0 kg N/ha).",
+                        "source": "FAO 2004 Table 4, sugar cane Punjab: N 170-270, P2O5 60-110, K2O 60-120 kg/ha. Timing: all P, K and 1/3 of N at planting in the furrows below the setts; the other 2/3 of N in two splits, 1/3 in April and 1/3 in May (days 30 and 60 assume spring planting around early March). FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    }
+                ]
+            },
+            {
+                "id": 20,
+                "name": "Grand growth",
+                "stage_order": 3,
+                "start_day": 120,
+                "end_day": 269,
+                "source": "Technology Times (Pakistan), sugarcane growth phases: germination to 30-35 days, tillering 45-120, grand growth 120-270, maturity and ripening 270-360 days after planting. https://technologytimes.pk/?p=37498 | Days 36-44 (between end of germination and start of tillering) are kept in the first stage.",
+                "irrigation_rule": {
+                    "id": 20,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 35.0,
+                    "moisture_min_pct": 25.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": 7,
+                    "water_mm": 121.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.65 for sugarcane (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 121 mm = p 0.65 x 155 mm/m (loam) x 1.2 m root depth (sugarcane, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm Interval from Agriculture Department Sindh, crop irrigation guidance: maize needs 6-8 irrigations, the first 3-4 weeks after sowing; sugarcane needs 30-33 irrigations, every 15 days in winter and weekly in summer. https://agri.sindh.gov.pk/irrigation Stage-to-season mapping assumes spring planting (Feb-Mar): germination in the cooler months (15 days), tillering and grand growth in summer (7 days), maturity in winter (15 days)."
+                },
+                "fertilizer_rules": []
+            },
+            {
+                "id": 21,
+                "name": "Maturity and ripening",
+                "stage_order": 4,
+                "start_day": 270,
+                "end_day": 359,
+                "source": "Technology Times (Pakistan), sugarcane growth phases: germination to 30-35 days, tillering 45-120, grand growth 120-270, maturity and ripening 270-360 days after planting. https://technologytimes.pk/?p=37498 | Days 36-44 (between end of germination and start of tillering) are kept in the first stage.",
+                "irrigation_rule": {
+                    "id": 21,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 35.0,
+                    "moisture_min_pct": 25.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": 15,
+                    "water_mm": 121.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.65 for sugarcane (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 121 mm = p 0.65 x 155 mm/m (loam) x 1.2 m root depth (sugarcane, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm Interval from Agriculture Department Sindh, crop irrigation guidance: maize needs 6-8 irrigations, the first 3-4 weeks after sowing; sugarcane needs 30-33 irrigations, every 15 days in winter and weekly in summer. https://agri.sindh.gov.pk/irrigation Stage-to-season mapping assumes spring planting (Feb-Mar): germination in the cooler months (15 days), tillering and grand growth in summer (7 days), maturity in winter (15 days)."
+                },
+                "fertilizer_rules": []
+            }
+        ]
+    },
+    {
+        "id": 1,
+        "name": "Wheat",
+        "total_days": 150,
+        "notes": "Irrigated wheat, central Punjab. Day 0 = sowing date. Stage days follow the PMD Faisalabad 2022-23 observations (sown 10 Nov, full maturity by day 149). Punjab Agriculture Department advises finishing sowing in irrigated areas by 20 November.",
+        "stages": [
+            {
+                "id": 1,
+                "name": "Germination and emergence",
+                "stage_order": 1,
+                "start_day": 0,
+                "end_day": 15,
+                "source": "Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf",
+                "irrigation_rule": {
+                    "id": 1,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": null,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for wheat (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (wheat, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm | Interval: prototype default from PMD Faisalabad 2022-23 irrigation dates (days 26, 62, 106, 117 after sowing; Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf) and Punjab Agriculture Department wheat water guidelines (APP, 14 Jan 2025): first water 20-25 days after sowing, second 80-90 days, third 125-130 days. https://www.app.com.pk/?p=924470 No calendar irrigation before tillering (first water is due 20-25 days after sowing); soil moisture still protects the seedlings."
+                },
+                "fertilizer_rules": [
+                    {
+                        "id": 1,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "DAP (18-46-0)",
+                        "rate_kg_per_ha": 130.4,
+                        "apply_on_day": 0,
+                        "instructions": "Before sowing: broadcast and mix into the soil together with the SOP and the first urea dose. Supplies 60.0 kg P2O5 and 23.5 kg N per ha.",
+                        "source": "FAO 2004 Table 4, wheat irrigated Punjab: N 75-160, P2O5 60-110, K2O 60 kg/ha. Timing: all P and K and half of N before sowing, other half with the 1st or 2nd irrigation. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 2,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "SOP (potassium sulphate, 0-0-50)",
+                        "rate_kg_per_ha": 120.0,
+                        "apply_on_day": 0,
+                        "instructions": "Before sowing, with the DAP. Supplies 60.0 kg K2O per ha.",
+                        "source": "FAO 2004 Table 4, wheat irrigated Punjab: N 75-160, P2O5 60-110, K2O 60 kg/ha. Timing: all P and K and half of N before sowing, other half with the 1st or 2nd irrigation. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 3,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 30.5,
+                        "apply_on_day": 0,
+                        "instructions": "Before sowing: first half of the nitrogen (37.5 kg N/ha) minus the N already in the DAP.",
+                        "source": "FAO 2004 Table 4, wheat irrigated Punjab: N 75-160, P2O5 60-110, K2O 60 kg/ha. Timing: all P and K and half of N before sowing, other half with the 1st or 2nd irrigation. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 5,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "DAP (18-46-0)",
+                        "rate_kg_per_ha": 184.8,
+                        "apply_on_day": 0,
+                        "instructions": "Before sowing: broadcast and mix into the soil together with the SOP and the first urea dose. Supplies 85.0 kg P2O5 and 33.3 kg N per ha.",
+                        "source": "FAO 2004 Table 4, wheat irrigated Punjab: N 75-160, P2O5 60-110, K2O 60 kg/ha. Timing: all P and K and half of N before sowing, other half with the 1st or 2nd irrigation. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 6,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "SOP (potassium sulphate, 0-0-50)",
+                        "rate_kg_per_ha": 120.0,
+                        "apply_on_day": 0,
+                        "instructions": "Before sowing, with the DAP. Supplies 60.0 kg K2O per ha.",
+                        "source": "FAO 2004 Table 4, wheat irrigated Punjab: N 75-160, P2O5 60-110, K2O 60 kg/ha. Timing: all P and K and half of N before sowing, other half with the 1st or 2nd irrigation. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 7,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 55.4,
+                        "apply_on_day": 0,
+                        "instructions": "Before sowing: first half of the nitrogen (58.8 kg N/ha) minus the N already in the DAP.",
+                        "source": "FAO 2004 Table 4, wheat irrigated Punjab: N 75-160, P2O5 60-110, K2O 60 kg/ha. Timing: all P and K and half of N before sowing, other half with the 1st or 2nd irrigation. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 9,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "DAP (18-46-0)",
+                        "rate_kg_per_ha": 239.1,
+                        "apply_on_day": 0,
+                        "instructions": "Before sowing: broadcast and mix into the soil together with the SOP and the first urea dose. Supplies 110.0 kg P2O5 and 43.0 kg N per ha.",
+                        "source": "FAO 2004 Table 4, wheat irrigated Punjab: N 75-160, P2O5 60-110, K2O 60 kg/ha. Timing: all P and K and half of N before sowing, other half with the 1st or 2nd irrigation. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 10,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "SOP (potassium sulphate, 0-0-50)",
+                        "rate_kg_per_ha": 120.0,
+                        "apply_on_day": 0,
+                        "instructions": "Before sowing, with the DAP. Supplies 60.0 kg K2O per ha.",
+                        "source": "FAO 2004 Table 4, wheat irrigated Punjab: N 75-160, P2O5 60-110, K2O 60 kg/ha. Timing: all P and K and half of N before sowing, other half with the 1st or 2nd irrigation. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 11,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 80.3,
+                        "apply_on_day": 0,
+                        "instructions": "Before sowing: first half of the nitrogen (80.0 kg N/ha) minus the N already in the DAP.",
+                        "source": "FAO 2004 Table 4, wheat irrigated Punjab: N 75-160, P2O5 60-110, K2O 60 kg/ha. Timing: all P and K and half of N before sowing, other half with the 1st or 2nd irrigation. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "name": "Third leaf",
+                "stage_order": 2,
+                "start_day": 16,
+                "end_day": 24,
+                "source": "Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf",
+                "irrigation_rule": {
+                    "id": 2,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": null,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for wheat (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (wheat, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm | Interval: prototype default from PMD Faisalabad 2022-23 irrigation dates (days 26, 62, 106, 117 after sowing; Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf) and Punjab Agriculture Department wheat water guidelines (APP, 14 Jan 2025): first water 20-25 days after sowing, second 80-90 days, third 125-130 days. https://www.app.com.pk/?p=924470 No calendar irrigation before tillering (first water is due 20-25 days after sowing); soil moisture still protects the seedlings."
+                },
+                "fertilizer_rules": []
+            },
+            {
+                "id": 3,
+                "name": "Tillering",
+                "stage_order": 3,
+                "start_day": 25,
+                "end_day": 59,
+                "source": "Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf",
+                "irrigation_rule": {
+                    "id": 3,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": 35,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for wheat (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (wheat, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm | Interval: prototype default from PMD Faisalabad 2022-23 irrigation dates (days 26, 62, 106, 117 after sowing; Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf) and Punjab Agriculture Department wheat water guidelines (APP, 14 Jan 2025): first water 20-25 days after sowing, second 80-90 days, third 125-130 days. https://www.app.com.pk/?p=924470"
+                },
+                "fertilizer_rules": [
+                    {
+                        "id": 4,
+                        "soil_fertility": "high",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 81.5,
+                        "apply_on_day": 25,
+                        "instructions": "Second half of the nitrogen (37.5 kg N/ha), top-dressed with the first or second irrigation. On light (sandy) soils FAO 2004 advises splitting the nitrogen into three doses; the Punjab Agriculture Department advises 2-3 equal doses.",
+                        "source": "FAO 2004 Table 4, wheat irrigated Punjab: N 75-160, P2O5 60-110, K2O 60 kg/ha. Timing: all P and K and half of N before sowing, other half with the 1st or 2nd irrigation. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 8,
+                        "soil_fertility": "medium",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 127.7,
+                        "apply_on_day": 25,
+                        "instructions": "Second half of the nitrogen (58.8 kg N/ha), top-dressed with the first or second irrigation. On light (sandy) soils FAO 2004 advises splitting the nitrogen into three doses; the Punjab Agriculture Department advises 2-3 equal doses.",
+                        "source": "FAO 2004 Table 4, wheat irrigated Punjab: N 75-160, P2O5 60-110, K2O 60 kg/ha. Timing: all P and K and half of N before sowing, other half with the 1st or 2nd irrigation. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    },
+                    {
+                        "id": 12,
+                        "soil_fertility": "low",
+                        "fertilizer_name": "Urea (46% N)",
+                        "rate_kg_per_ha": 173.9,
+                        "apply_on_day": 25,
+                        "instructions": "Second half of the nitrogen (80.0 kg N/ha), top-dressed with the first or second irrigation. On light (sandy) soils FAO 2004 advises splitting the nitrogen into three doses; the Punjab Agriculture Department advises 2-3 equal doses.",
+                        "source": "FAO 2004 Table 4, wheat irrigated Punjab: N 75-160, P2O5 60-110, K2O 60 kg/ha. Timing: all P and K and half of N before sowing, other half with the 1st or 2nd irrigation. FAO (2004) Fertilizer Use by Crop in Pakistan, Chapter 4, Table 4 and application guidance. https://www.fao.org/4/y5460e/y5460e08.htm Low end of the FAO range used for high-fertility soil, high end for low-fertility soil, midpoint for medium (midpoint is this project's interpolation). Converted to products with standard grades urea 46% N, DAP 18% N + 46% P2O5, SOP (potassium sulphate) 50% K2O."
+                    }
+                ]
+            },
+            {
+                "id": 4,
+                "name": "Shooting (stem elongation)",
+                "stage_order": 4,
+                "start_day": 60,
+                "end_day": 94,
+                "source": "Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf",
+                "irrigation_rule": {
+                    "id": 4,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": 40,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for wheat (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (wheat, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm | Interval: prototype default from PMD Faisalabad 2022-23 irrigation dates (days 26, 62, 106, 117 after sowing; Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf) and Punjab Agriculture Department wheat water guidelines (APP, 14 Jan 2025): first water 20-25 days after sowing, second 80-90 days, third 125-130 days. https://www.app.com.pk/?p=924470"
+                },
+                "fertilizer_rules": []
+            },
+            {
+                "id": 5,
+                "name": "Heading",
+                "stage_order": 5,
+                "start_day": 95,
+                "end_day": 103,
+                "source": "Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf",
+                "irrigation_rule": {
+                    "id": 5,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": 12,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for wheat (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (wheat, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm | Interval: prototype default from PMD Faisalabad 2022-23 irrigation dates (days 26, 62, 106, 117 after sowing; Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf) and Punjab Agriculture Department wheat water guidelines (APP, 14 Jan 2025): first water 20-25 days after sowing, second 80-90 days, third 125-130 days. https://www.app.com.pk/?p=924470"
+                },
+                "fertilizer_rules": []
+            },
+            {
+                "id": 6,
+                "name": "Flowering",
+                "stage_order": 6,
+                "start_day": 104,
+                "end_day": 117,
+                "source": "Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf",
+                "irrigation_rule": {
+                    "id": 6,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": 12,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for wheat (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (wheat, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm | Interval: prototype default from PMD Faisalabad 2022-23 irrigation dates (days 26, 62, 106, 117 after sowing; Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf) and Punjab Agriculture Department wheat water guidelines (APP, 14 Jan 2025): first water 20-25 days after sowing, second 80-90 days, third 125-130 days. https://www.app.com.pk/?p=924470"
+                },
+                "fertilizer_rules": []
+            },
+            {
+                "id": 7,
+                "name": "Milk maturity",
+                "stage_order": 7,
+                "start_day": 118,
+                "end_day": 134,
+                "source": "Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf",
+                "irrigation_rule": {
+                    "id": 7,
+                    "irrigation_allowed": true,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": 12,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for wheat (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (wheat, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm | Interval: prototype default from PMD Faisalabad 2022-23 irrigation dates (days 26, 62, 106, 117 after sowing; Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf) and Punjab Agriculture Department wheat water guidelines (APP, 14 Jan 2025): first water 20-25 days after sowing, second 80-90 days, third 125-130 days. https://www.app.com.pk/?p=924470"
+                },
+                "fertilizer_rules": []
+            },
+            {
+                "id": 8,
+                "name": "Wax maturity",
+                "stage_order": 8,
+                "start_day": 135,
+                "end_day": 143,
+                "source": "Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf",
+                "irrigation_rule": {
+                    "id": 8,
+                    "irrigation_allowed": false,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": null,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for wheat (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (wheat, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm | Interval: prototype default from PMD Faisalabad 2022-23 irrigation dates (days 26, 62, 106, 117 after sowing; Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf) and Punjab Agriculture Department wheat water guidelines (APP, 14 Jan 2025): first water 20-25 days after sowing, second 80-90 days, third 125-130 days. https://www.app.com.pk/?p=924470 No irrigation from wax maturity on: the PMD 2022-23 crop had its last irrigation on day 117 and the Punjab schedule ends by day 125-130."
+                },
+                "fertilizer_rules": []
+            },
+            {
+                "id": 9,
+                "name": "Full maturity",
+                "stage_order": 9,
+                "start_day": 144,
+                "end_day": 149,
+                "source": "Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf",
+                "irrigation_rule": {
+                    "id": 9,
+                    "irrigation_allowed": false,
+                    "moisture_trigger_pct": 45.0,
+                    "moisture_min_pct": 35.0,
+                    "moisture_target_pct": 85.0,
+                    "interval_days": null,
+                    "water_mm": 85.0,
+                    "source": "Trigger = 100 - 100 x p, with p = 0.55 for wheat (FAO-56 Table 22 - soil water depletion fraction p and root depth Zr. https://www.fao.org/4/x0490e/x0490e0e.htm); the calibrated moisture % is treated as an approximation of available soil water. Minimum and target % are prototype defaults. Water 85 mm = p 0.55 x 155 mm/m (loam) x 1.0 m root depth (wheat, lower end of FAO-56 Table 22 range); FAO-56 Table 19 - loam available water 0.13-0.18 m3/m3 (midpoint 155 mm per m of root depth). https://www.fao.org/4/x0490e/x0490e0c.htm | Interval: prototype default from PMD Faisalabad 2022-23 irrigation dates (days 26, 62, 106, 117 after sowing; Pakistan Meteorological Department (PMD), Regional Agromet Centre Faisalabad: 'Wheat Crop Development in Central Punjab (Faisalabad, 2022-23)', phenological observations for variety Arooj-2022 sown 10 Nov 2022 (days = days after sowing). https://namc.pmd.gov.pk/assets/crop-reports/1038294586Model-crop-report-Faisalabad-wheat-2022-23.pdf) and Punjab Agriculture Department wheat water guidelines (APP, 14 Jan 2025): first water 20-25 days after sowing, second 80-90 days, third 125-130 days. https://www.app.com.pk/?p=924470 No irrigation from wax maturity on: the PMD 2022-23 crop had its last irrigation on day 117 and the Punjab schedule ends by day 125-130."
+                },
+                "fertilizer_rules": []
+            }
+        ]
+    }
+]

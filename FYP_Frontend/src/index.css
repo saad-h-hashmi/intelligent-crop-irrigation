@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ design tokens
+   Palette: canal water (blue-teal), ripe wheat (gold), leaf and silt, on a cool field-mist base.
+   Field/series colours are the validated categorical set (colour-blind safe, checked with the
+   dataviz validator); status colours always come with an icon and a word, never colour alone. */
+@theme {
+  --font-display: "Familjen Grotesk Variable", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "Instrument Sans Variable", "Segoe UI", system-ui, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Instrument Sans Variable", serif;
+
+  --color-mist: #edf1ea;
+  --color-paper: #f8faf6;
+  --color-surface: #ffffff;
+  --color-line: #d8e0d6;
+  --color-line-strong: #bfcabd;
+  --color-grid: #e4e9e2;
+  --color-ink: #13261f;
+  --color-ink-2: #4b5e55;
+  --color-ink-3: #74867d;
+
+  --color-canal-50: #e9f4f6;
+  --color-canal-100: #cfe7ec;
+  --color-canal-200: #a3d1db;
+  --color-canal-300: #6fb5c5;
+  --color-canal-400: #3f97ab;
+  --color-canal: #157a91;
+  --color-canal-600: #116479;
+  --color-canal-deep: #0c4f61;
+  --color-canal-900: #08303b;
+
+  --color-wheat-50: #fbf3e0;
+  --color-wheat-100: #f6e4bb;
+  --color-wheat: #d99a1e;
+  --color-wheat-deep: #9a6a0c;
+
+  --color-leaf-50: #e8f3ea;
+  --color-leaf: #2f7a45;
+  --color-silt: #7b5232;
+  --color-soil-dry: #b08a62;
+  --color-soil-wet: #3b2a1e;
+
+  --color-night: #0a1b28;
+  --color-night-2: #12324a;
+
+  /* status: fill / text-safe pairs */
+  --color-good: #1f9a3c;
+  --color-good-ink: #136b2a;
+  --color-good-50: #e5f4e8;
+  --color-warn: #e8a317;
+  --color-warn-ink: #8a5a00;
+  --color-warn-50: #fdf3dc;
+  --color-bad: #d23b3b;
+  --color-bad-ink: #a12424;
+  --color-bad-50: #fbe7e5;
+  --color-info-50: #e7f1f5;
+
+  /* field series, in fixed order (validated categorical slots) */
+  --color-s1: #257de0;
+  --color-s2: #f47230;
+  --color-s3: #00b894;
+  --color-s4: #f2a600;
+  --color-s5: #ee7fac;
+  --color-s6: #008a17;
+  --color-s7: #6a4ce2;
+  --color-s8: #ec4647;
+
+  --radius-plot: 1.25rem;
+  --radius-panel: 1.75rem;
+
+  --shadow-lift: 0 18px 40px -18px rgb(12 79 97 / 0.35), 0 2px 6px -2px rgb(12 79 97 / 0.12);
+  --shadow-soft: 0 1px 2px rgb(19 38 31 / 0.06);
+
+  --animate-drift-a: drift-a 46s ease-in-out infinite alternate;
+  --animate-drift-b: drift-b 58s ease-in-out infinite alternate;
+  --animate-pulse-dot: pulse-dot 2.4s ease-in-out infinite;
+
+  @keyframes drift-a {
+    from { transform: translate3d(-8%, -6%, 0) scale(1); }
+    to { transform: translate3d(10%, 8%, 0) scale(1.15); }
+  }
+  @keyframes drift-b {
+    from { transform: translate3d(6%, 4%, 0) scale(1.1); }
+    to { transform: translate3d(-10%, -8%, 0) scale(0.95); }
+  }
+  @keyframes pulse-dot {
+    0%, 100% { box-shadow: 0 0 0 0 rgb(31 154 60 / 0.45); }
+    50% { box-shadow: 0 0 0 6px rgb(31 154 60 / 0); }
+  }
+
+  --animate-flow: flow 1.6s linear infinite;
+  --animate-rain-a: rain 0.9s linear infinite;
+  --animate-rain-b: rain 1.35s linear infinite;
+  --animate-sheen: sheen 3.2s ease-in-out infinite;
+
+  /* water moving along a meter */
+  @keyframes flow {
+    from { background-position: 0 0; }
+    to { background-position: 28px 0; }
+  }
+  /* rain streaks falling through a card */
+  @keyframes rain {
+    from { background-position: 0 0; }
+    to { background-position: -40px 160px; }
+  }
+  /* a soft highlight travelling across water */
+  @keyframes sheen {
+    0% { transform: translateX(-120%); }
+    60%, 100% { transform: translateX(220%); }
+  }
+}
+
+/* ------------------------------------------------------------------ base */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-mist);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+  p { text-wrap: pretty; }
+
+  /* Urdu: Nastaliq needs room above and below each line */
+  html[lang="ur"] body { font-family: var(--font-urdu); line-height: 2.05; font-size: 1.02rem; }
+  html[lang="ur"] h1, html[lang="ur"] h2, html[lang="ur"] h3, html[lang="ur"] h4 {
+    font-family: var(--font-urdu); letter-spacing: 0; line-height: 1.75; font-weight: 700;
+  }
+  html[lang="ur"] .num, html[lang="ur"] [dir="ltr"] { font-family: var(--font-sans); }
+  /* labels on the 3D model: Nastaliq needs a little more size to stay readable */
+  html[lang="ur"] .callout-title { font-size: 13px; line-height: 1.7; }
+  html[lang="ur"] .callout-sub { font-size: 12px; line-height: 1.7; }
+
+  :focus-visible { outline: 2px solid var(--color-canal); outline-offset: 2px; border-radius: 6px; }
+  ::selection { background: var(--color-canal-100); }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
+
+/* numbers: proportional for big standalone values, tabular in tables and axes */
+@utility num { font-family: var(--font-sans); font-variant-numeric: proportional-nums; }
+@utility tnum { font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* recharts: keep its focus outline from showing a box on click */
+.recharts-wrapper .recharts-surface:focus { outline: none; }
