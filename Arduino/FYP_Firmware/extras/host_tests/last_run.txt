@@ -1,0 +1,71 @@
+Unit tests (g++ test_core.cpp): 84 checks, 0 failed
+
+End-to-end test with the real backend (python3 run_e2e.py), 08 Dec 2026:
+Test account fwtest_hsvyib, device 3, fields {1: 7, 2: 8, 3: 9}
+Firmware built for the PC with the simulated board
+
+1. Start-up and first upload
+  ok   uploads go to /api/device/sync/
+  ok   the device key is sent in X-Device-Key
+  ok   three soil values (wet pots)
+  ok   temperature and humidity
+  ok   tank distance 8.0 cm (stray echoes filtered)
+  ok   light level
+  ok   the backend sends the tank limits and the 300 s limit
+  ok   no pump ran by itself
+  ok   next upload 62.5 s later (every 60 s)
+  ok   soil probes + DHT22 powered 2.1 s of 62 s (only while read)
+2. Pot 1 dries out: automatic watering, stopped at the target moisture
+  ok   the stop came with a reading at the target (raw 1718 <= 1869)
+  ok   automatic run stopped early: 105 s of 245 s
+  ok   pump 1 off 0.04 s after the stop arrived
+  ok   backend event: auto, stopped, target_reached, 1.83 L (estimated)
+3. Manual watering of pot 1 for 30 s
+  ok   pump 1 ran 30.000 s
+  ok   reported 1.4 s after the pump stopped
+  ok   result: done, 30 s
+  ok   backend event: ('completed', 0.52) (30 s x 17.4 mL/s)
+  ok   pot 1 soil wetter after watering (raw 1711 -> 1501)
+4. Pots 1, 2 and 3 queued together (20 s each)
+  ok   pumps ran in order [1, 2, 3]
+  ok   each ran 20 s
+  ok   never two pumps at once
+  ok   next pump started 0.9 s after the last one stopped
+  ok   three completed events
+5. Pot 2 for 120 s, stopped from the dashboard
+  ok   stop accepted (201)
+  ok   pump stopped 10.5 s after the Stop (one 10 s upload cycle while running)
+  ok   result: stopped, 21 s
+  ok   backend event: stopped by the farmer
+6. Tank running dry during a run, laptop not answering
+  ok   pump 3 stopped after 14.7 s (asked for 120 s)
+  ok   stopped by the ESP32 itself
+  ok   result: stopped, 15 s
+  ok   backend event: stopped because the tank was critically low
+  ok   backend refuses watering while the tank is critical (409)
+7. No echo from the tank sensor
+  ok   pump 1 did not run
+  ok   reported as failed, 0 s
+  ok   backend event: failed
+  ok   distance sent as null
+8. Laptop not answering during a 25 s run
+  ok   pump 2 still ran exactly 25.000 s
+  ok   3 uploads failed meanwhile
+  ok   a finished run is reported at once, even between retries
+8b. Laptop away for a while, nothing running
+  ok   retries after 12.5 s, 22.5 s, 42.5 s, 62.5 s (10, 20, 40, 60 s + about 2.6 s of reading)
+  ok   backend event: completed
+9. Pump noise knocks the sensors out at switch-off
+  ok   the ESP32 switched the sensor power off and on
+  ok   the upload after the run has good values
+10. Numbered uploads (data-transfer reliability)
+  ok   uploads numbered 1 to 59, one after another
+  ok   backend counted 50 received and 9 missed (driver: 50 and 9); 84.75 % delivered
+11. A run across the 49-day wrap of the clock (and a fresh power-on)
+  ok   the run crossed the wrap (4294943 s -> 4295003 s)
+  ok   pump 3 ran 60.000 s
+  ok   result: done, 60 s
+  ok   uploads keep their 60 s rhythm after the wrap
+  ok   after a power-on the numbers start at 1 again; the backend counts it as a restart, not as lost uploads
+
+51 checks, 0 failed
