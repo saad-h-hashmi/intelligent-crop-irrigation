@@ -1,0 +1,308 @@
+[69 s] Soil raw 1/2/3: 850 / 1124 / 3130 | Tank: 2.0 cm | 21.2 C 76% | 2 lux | server OK 0 s ago
+[131 s] Soil raw 1/2/3: 864 / 1037 / 3117 | Tank: 10.2 cm | 21.3 C 76% | 7 lux | server OK 0 s ago
+[194 s] Soil raw 1/2/3: 896 / 1057 / 3126 | Tank: 11.5 cm | 21.3 C 76% | 7 lux | server OK 0 s ago
+[257 s] Soil raw 1/2/3: 917 / 1062 / 3148 | Tank: 11.5 cm | 21.2 C 76% | 7 lux | server OK 0 s ago
+[319 s] Soil raw 1/2/3: 928 / 1071 / 3163 | Tank: 11.5 cm | 21.2 C 76% | 7 lux | server OK 0 s ago
+[382 s] Soil raw 1/2/3: 943 / 1078 / 3182 | Tank: 11.5 cm | 21.2 C 76% | 7 lux | server OK 0 s ago
+[445 s] Soil raw 1/2/3: 954 / 1090 / 3200 | Tank: 11.5 cm | 21.2 C 76% | 7 lux | server OK 0 s ago
+[507 s] Soil raw 1/2/3: 959 / 1092 / 3226 | Tank: 11.5 cm | 21.2 C 75% | 5 lux | server OK 0 s ago
+[570 s] Soil raw 1/2/3: 967 / 1270 / 3203 | Tank: 19.9 cm | 21.2 C 76% | 5 lux | server OK 0 s ago
+[633 s] Soil raw 1/2/3: 976 / 1240 / 3073 | Tank: 2.3 cm | 21.2 C 75% | 5 lux | server OK 0 s ago
+[696 s] Soil raw 1/2/3: 978 / 1181 / 3103 | Tank: 2.6 cm | 21.2 C 75% | 7 lux | server OK 0 s ago
+[758 s] Soil raw 1/2/3: 986 / 1224 / 3130 | Tank: 2.6 cm | 21.2 C 75% | 7 lux | server OK 0 s ago
+[821 s] Soil raw 1/2/3: 993 / 1215 / 3138 | Tank: 2.6 cm | 21.2 C 75% | 7 lux | server OK 0 s ago
+[883 s] Soil raw 1/2/3: 999 / 1226 / 3149 | Tank: 2.7 cm | 21.1 C 75% | 7 lux | server OK 0 s ago
+[946 s] Soil raw 1/2/3: 1008 / 1243 / 3169 | Tank: 2.6 cm | 21.1 C 75% | 7 lux | server OK 0 s ago
+[1009 s] Soil raw 1/2/3: 1009 / 1261 / 3186 | Tank: 2.7 cm | 21.2 C 76% | 7 lux | server OK 0 s ago
+[1072 s] Soil raw 1/2/3: 1024 / 1306 / 3198 | Tank: 2.7 cm | 21.1 C 75% | 7 lux | server OK 0 s ago
+[1134 s] Soil raw 1/2/3: 1034 / 1348 / 3215 | Tank: 2.6 cm | 21.2 C 76% | 6 lux | server OK 0 s ago
+[1197 s] Soil raw 1/2/3: 1036 / 1344 / 3234 | Tank: 2.6 cm | 21.1 C 75% | 7 lux | server OK 0 s ago
+[1259 s] Soil raw 1/2/3: 1031 / 1349 / 3245 | Tank: 2.3 cm | 21.2 C 74% | 7 lux | server OK 0 s ago
+[1322 s] Soil raw 1/2/3: 1044 / 1377 / 3254 | Tank: 2.3 cm | 21.1 C 75% | 7 lux | server OK 0 s ago
+[1384 s] Soil raw 1/2/3: 1044 / 1374 / 3262 | Tank: 2.3 cm | 21.2 C 76% | 7 lux | server OK 0 s ago
+[1447 s] Soil raw 1/2/3: 1041 / 1380 / 3273 | Tank: 2.3 cm | 21.2 C 76% | 7 lux | server OK 0 s ago
+[1510 s] Soil raw 1/2/3: 1052 / 1354 / 3290 | Tank: 2.3 cm | 21.1 C 76% | 7 lux | server OK 0 s ago
+[1572 s] Soil raw 1/2/3: 1047 / 1374 / 3286 | Tank: 2.3 cm | 21.2 C 77% | 6 lux | server OK 0 s ago
+[1635 s] Soil raw 1/2/3: 1055 / 1376 / 3291 | Tank: 2.3 cm | 21.1 C 76% | 7 lux | server OK 0 s ago
+[1698 s] Soil raw 1/2/3: 1062 / 1386 / 3295 | Tank: 2.3 cm | 21.1 C 76% | 7 lux | server OK 0 s ago
+[1760 s] Soil raw 1/2/3: 1063 / 1375 / 3305 | Tank: 2.3 cm | 21.0 C 76% | 7 lux | server OK 0 s ago
+[1823 s] Soil raw 1/2/3: 1058 / 1373 / 3303 | Tank: 2.3 cm | 21.0 C 76% | 7 lux | server OK 0 s ago
+[1886 s] Soil raw 1/2/3: 1069 / 1361 / 3311 | Tank: 2.3 cm | 21.1 C 75% | 7 lux | server OK 0 s ago
+[1949 s] Soil raw 1/2/3: 2657 / 1352 / 3364 | Tank: 2.3 cm | 21.1 C 76% | 7 lux | server OK 0 s ago
+[2011 s] Soil raw 1/2/3: 700 / 1339 / 3306 | Tank: 2.3 cm | 21.1 C 76% | 7 lux | server OK 0 s ago
+[2074 s] Soil raw 1/2/3: 333 / 1329 / 3313 | Tank: 2.3 cm | 21.1 C 76% | 6 lux | server OK 0 s ago
+[2137 s] Soil raw 1/2/3: 414 / 1334 / 3307 | Tank: 2.3 cm | 21.2 C 76% | 7 lux | server OK 0 s ago
+[2199 s] Soil raw 1/2/3: 522 / 1347 / 3304 | Tank: 2.3 cm | 21.2 C 76% | 7 lux | server OK 0 s ago
+[2262 s] Soil raw 1/2/3: 588 / 1358 / 3315 | Tank: 2.3 cm | 21.2 C 75% | 7 lux | server OK 0 s ago
+[2324 s] Soil raw 1/2/3: 627 / 2624 / 3339 | Tank: 2.3 cm | 21.2 C 75% | 7 lux | server OK 0 s ago
+[2387 s] Soil raw 1/2/3: 656 / 841 / 3303 | Tank: 2.3 cm | 21.2 C 75% | 7 lux | server OK 0 s ago
+[2450 s] Soil raw 1/2/3: 675 / 898 / 3117 | Tank: 2.3 cm | 21.2 C 75% | 4 lux | server OK 0 s ago
+[2513 s] Soil raw 1/2/3: 692 / 949 / 3298 | Tank: 2.3 cm | 21.3 C 74% | 7 lux | server OK 0 s ago
+[2576 s] Soil raw 1/2/3: 707 / 964 / 2465 | Tank: 2.3 cm | 21.3 C 74% | 7 lux | server OK 0 s ago
+[2639 s] Soil raw 1/2/3: 718 / 965 / 1302 | Tank: 2.3 cm | 21.3 C 74% | 7 lux | server OK 0 s ago
+[2702 s] Soil raw 1/2/3: 726 / 977 / 1407 | Tank: 2.3 cm | 21.3 C 74% | 7 lux | server OK 0 s ago
+[2764 s] Soil raw 1/2/3: 744 / 1012 / 1446 | Tank: 2.3 cm | 21.3 C 74% | 7 lux | server OK 0 s ago
+[2827 s] Soil raw 1/2/3: 766 / 1046 / 2329 | Tank: 2.3 cm | 21.4 C 74% | 7 lux | server OK 0 s ago
+[2889 s] Soil raw 1/2/3: 773 / 1074 / 1198 | Tank: 2.3 cm | 21.4 C 74% | 7 lux | server OK 0 s ago
+[2952 s] Soil raw 1/2/3: 785 / 1089 / 1295 | Tank: 2.3 cm | 21.4 C 74% | 7 lux | server OK 0 s ago
+[3015 s] Soil raw 1/2/3: 794 / 1090 / 1337 | Tank: 2.3 cm | 21.4 C 74% | 7 lux | server OK 0 s ago
+[3077 s] Soil raw 1/2/3: 811 / 1001 / 1374 | Tank: 2.3 cm | 21.4 C 74% | 7 lux | server OK 0 s ago
+[3140 s] Soil raw 1/2/3: 819 / 1007 / 1390 | Tank: 2.3 cm | 21.4 C 74% | 7 lux | server OK 0 s ago
+[3202 s] Soil raw 1/2/3: 828 / 1020 / 1399 | Tank: 2.3 cm | 21.4 C 74% | 7 lux | server OK 0 s ago
+[3265 s] Soil raw 1/2/3: 833 / 1029 / 1410 | Tank: 2.3 cm | 21.3 C 73% | 7 lux | server OK 0 s ago
+[3328 s] Soil raw 1/2/3: 839 / 1031 / 1417 | Tank: 2.3 cm | 21.4 C 74% | 7 lux | server OK 0 s ago
+Pump 1 ON for 30 s
+[3338 s] Soil raw 1/2/3: 834 / 1054 / 1454 | Tank: no echo | 21.4 C 73% | 8 lux | server OK 0 s ago | pump 1 ON 10/30 s
+[3349 s] Soil raw 1/2/3: 831 / 1017 / 1411 | Tank: 2.0 cm | 21.4 C 74% | 2 lux | server OK 0 s ago | pump 1 ON 21/30 s
+Pump 1 done
+Reported 1 finished pump run
+[3359 s] Soil raw 1/2/3: 829 / 1023 / 1464 | Tank: 3.0 cm | 21.4 C 74% | 7 lux | server OK 0 s ago
+[3422 s] Soil raw 1/2/3: 837 / 1010 / 1439 | Tank: 2.3 cm | 21.5 C 74% | 7 lux | server OK 0 s ago
+Pump 1 ON for 30 s
+[3433 s] Soil raw 1/2/3: 850 / 1074 / 1465 | Tank: no echo | 21.5 C 74% | 7 lux | server OK 0 s ago | pump 1 ON 10/30 s
+[3443 s] Soil raw 1/2/3: 841 / 1107 / 1479 | Tank: 2.0 cm | 21.5 C 74% | 7 lux | server OK 0 s ago | pump 1 ON 21/30 s
+Pump 1 done
+Reported 1 finished pump run
+[3454 s] Soil raw 1/2/3: 840 / 1125 / 1486 | Tank: 3.6 cm | 21.5 C 74% | 7 lux | server OK 0 s ago
+[3516 s] Soil raw 1/2/3: 838 / 1070 / 1455 | Tank: 3.6 cm | 21.5 C 74% | 7 lux | server OK 0 s ago
+[3579 s] Soil raw 1/2/3: 859 / 1076 / 1457 | Tank: 2.7 cm | 21.5 C 73% | 7 lux | server OK 0 s ago
+Pump 1 ON for 30 s
+[3590 s] Soil raw 1/2/3: 857 / 1041 / 1485 | Tank: 3.6 cm | 21.5 C 73% | 7 lux | server OK 0 s ago | pump 1 ON 10/30 s
+Pump 1 stopped from the dashboard
+Reported 1 finished pump run
+[3593 s] Soil raw 1/2/3: 844 / 1050 / 1496 | Tank: 2.7 cm | 21.5 C 73% | 5 lux | server OK 0 s ago
+[3656 s] Soil raw 1/2/3: 846 / 996 / 1484 | Tank: 3.6 cm | 21.5 C 74% | 8 lux | server OK 0 s ago
+[3718 s] Soil raw 1/2/3: 862 / 1042 / 1480 | Tank: 3.6 cm | 21.5 C 74% | 7 lux | server OK 0 s ago
+[3781 s] Soil raw 1/2/3: 868 / 1092 / 1480 | Tank: 2.3 cm (98%) | 21.4 C 74% | 7 lux | server OK 0 s ago
+[3843 s] Soil raw 1/2/3: 879 / 1087 / 1487 | Tank: 2.3 cm (97%) | 21.4 C 74% | 7 lux | server OK 0 s ago
+[3906 s] Soil raw 1/2/3: 884 / 1088 / 1486 | Tank: 2.3 cm (98%) | 21.4 C 74% | 7 lux | server OK 0 s ago
+[3968 s] Soil raw 1/2/3: 902 / 1088 / 1497 | Tank: 2.3 cm (98%) | 21.4 C 74% | 8 lux | server OK 0 s ago
+[4031 s] Soil raw 1/2/3: 907 / 1100 / 1506 | Tank: 2.3 cm (98%) | 21.3 C 74% | 8 lux | server OK 0 s ago
+[4094 s] Soil raw 1/2/3: 906 / 1050 / 1505 | Tank: 2.3 cm (98%) | 21.3 C 74% | 8 lux | server OK 0 s ago
+[4156 s] Soil raw 1/2/3: 912 / 1043 / 1494 | Tank: 2.3 cm (98%) | 21.3 C 74% | 8 lux | server OK 0 s ago
+[4219 s] Soil raw 1/2/3: 914 / 1041 / 1509 | Tank: 2.3 cm (97%) | 21.3 C 74% | 7 lux | server OK 0 s ago
+[4282 s] Soil raw 1/2/3: 914 / 1055 / 1511 | Tank: 2.3 cm (97%) | 21.3 C 74% | 8 lux | server OK 0 s ago
+[4344 s] Soil raw 1/2/3: 925 / 1053 / 1517 | Tank: 2.3 cm (98%) | 21.3 C 75% | 7 lux | server OK 0 s ago
+[4407 s] Soil raw 1/2/3: 914 / 1045 / 1521 | Tank: 2.3 cm (98%) | 21.2 C 75% | 7 lux | server OK 0 s ago
+[4469 s] Soil raw 1/2/3: 912 / 1056 / 1526 | Tank: 2.3 cm (98%) | 21.2 C 74% | 8 lux | server OK 0 s ago
+[4532 s] Soil raw 1/2/3: 931 / 1046 / 1529 | Tank: 2.3 cm (97%) | 21.2 C 74% | 8 lux | server OK 0 s ago
+[4595 s] Soil raw 1/2/3: 927 / 1055 / 1537 | Tank: 2.3 cm (98%) | 21.2 C 75% | 8 lux | server OK 0 s ago
+[4657 s] Soil raw 1/2/3: 914 / 1065 / 1536 | Tank: 2.3 cm (98%) | 21.1 C 75% | 8 lux | server OK 0 s ago
+[4720 s] Soil raw 1/2/3: 924 / 1060 / 1550 | Tank: 2.3 cm (98%) | 21.1 C 76% | 8 lux | server OK 0 s ago
+[4783 s] Soil raw 1/2/3: 927 / 1065 / 1560 | Tank: 2.3 cm (98%) | 21.1 C 76% | 7 lux | server OK 0 s ago
+[4845 s] Soil raw 1/2/3: 919 / 1064 / 1567 | Tank: 2.3 cm (98%) | 21.1 C 75% | 8 lux | server OK 0 s ago
+[4908 s] Soil raw 1/2/3: 939 / 1068 / 1575 | Tank: 2.3 cm (98%) | 21.1 C 75% | 8 lux | server OK 0 s ago
+[4971 s] Soil raw 1/2/3: 928 / 1066 / 1571 | Tank: 2.3 cm (98%) | 21.1 C 75% | 8 lux | server OK 0 s ago
+[5033 s] Soil raw 1/2/3: 932 / 1063 / 1579 | Tank: 2.3 cm (98%) | 21.2 C 75% | 8 lux | server OK 0 s ago
+[5096 s] Soil raw 1/2/3: 937 / 1071 / 1583 | Tank: 2.3 cm (98%) | 21.2 C 75% | 8 lux | server OK 0 s ago
+[5158 s] Soil raw 1/2/3: 942 / 1061 / 1588 | Tank: 2.3 cm (98%) | 21.1 C 75% | 8 lux | server OK 0 s ago
+[5221 s] Soil raw 1/2/3: 945 / 1076 / 1594 | Tank: 2.3 cm (98%) | 21.1 C 75% | 7 lux | server OK 0 s ago
+[5284 s] Soil raw 1/2/3: 953 / 1068 / 1600 | Tank: 2.3 cm (98%) | 21.2 C 75% | 7 lux | server OK 0 s ago
+[5346 s] Soil raw 1/2/3: 948 / 1080 / 1606 | Tank: 2.3 cm (98%) | 21.2 C 75% | 8 lux | server OK 0 s ago
+[5412 s] Soil raw 1/2/3: 949 / 1084 / 1611 | Tank: 2.3 cm (98%) | 21.2 C 76% | 8 lux | server OK 0 s ago
+[5474 s] Soil raw 1/2/3: 944 / 1079 / 1612 | Tank: 2.3 cm (97%) | 21.1 C 75% | 8 lux | server OK 0 s ago
+[5537 s] Soil raw 1/2/3: 957 / 1074 / 1617 | Tank: 2.3 cm (98%) | 21.1 C 75% | 8 lux | server OK 0 s ago
+[5600 s] Soil raw 1/2/3: 958 / 1075 / 1622 | Tank: 2.3 cm (98%) | 21.1 C 76% | 3 lux | server OK 0 s ago
+[5663 s] Soil raw 1/2/3: 955 / 1074 / 1632 | Tank: 2.3 cm (98%) | 21.1 C 76% | 3 lux | server OK 0 s ago
+[5725 s] Soil raw 1/2/3: 948 / 1094 / 1621 | Tank: 2.3 cm (98%) | 21.1 C 76% | 3 lux | server OK 0 s ago
+[5788 s] Soil raw 1/2/3: 957 / 1081 / 1635 | Tank: 2.3 cm (98%) | 21.0 C 74% | 3 lux | server OK 0 s ago
+[5850 s] Soil raw 1/2/3: 952 / 1085 / 1650 | Tank: 2.3 cm (97%) | 21.0 C 75% | 3 lux | server OK 0 s ago
+[5913 s] Soil raw 1/2/3: 955 / 1089 / 1642 | Tank: 2.3 cm (98%) | 21.0 C 75% | 3 lux | server OK 0 s ago
+[5976 s] Soil raw 1/2/3: 961 / 1098 / 1654 | Tank: 2.3 cm (97%) | 21.0 C 75% | 3 lux | server OK 0 s ago
+[6038 s] Soil raw 1/2/3: 975 / 1099 / 1655 | Tank: 2.3 cm (98%) | 21.0 C 75% | 3 lux | server OK 0 s ago
+[6101 s] Soil raw 1/2/3: 980 / 1091 / 1650 | Tank: 2.3 cm (98%) | 21.0 C 74% | 3 lux | server OK 0 s ago
+[6164 s] Soil raw 1/2/3: 975 / 1098 / 1663 | Tank: 2.3 cm (98%) | 21.0 C 74% | 3 lux | server OK 0 s ago
+[6226 s] Soil raw 1/2/3: 981 / 1112 / 1660 | Tank: 2.3 cm (97%) | 21.0 C 74% | 3 lux | server OK 0 s ago
+[6289 s] Soil raw 1/2/3: 991 / 1105 / 1669 | Tank: 2.3 cm (98%) | 21.0 C 74% | 3 lux | server OK 0 s ago
+[6351 s] Soil raw 1/2/3: 982 / 1099 / 1666 | Tank: 2.3 cm (98%) | 21.0 C 74% | 3 lux | server OK 0 s ago
+[6414 s] Soil raw 1/2/3: 999 / 1106 / 1670 | Tank: 2.3 cm (98%) | 21.0 C 74% | 3 lux | server OK 0 s ago
+[6476 s] Soil raw 1/2/3: 994 / 1101 / 1678 | Tank: 2.3 cm (98%) | 21.0 C 74% | 3 lux | server OK 0 s ago
+[6539 s] Soil raw 1/2/3: 1006 / 1120 / 1679 | Tank: 2.3 cm (98%) | 21.0 C 74% | 3 lux | server OK 0 s ago
+[6601 s] Soil raw 1/2/3: 996 / 1117 / 1684 | Tank: 2.3 cm (98%) | 20.9 C 74% | 3 lux | server OK 0 s ago
+[6664 s] Soil raw 1/2/3: 998 / 1122 / 1686 | Tank: 2.3 cm (98%) | 20.9 C 74% | 3 lux | server OK 0 s ago
+[6727 s] Soil raw 1/2/3: 1010 / 1132 / 1692 | Tank: 2.3 cm (98%) | 20.9 C 74% | 3 lux | server OK 0 s ago
+[6789 s] Soil raw 1/2/3: 1001 / 1120 / 1693 | Tank: 2.3 cm (98%) | 20.9 C 74% | 3 lux | server OK 0 s ago
+[6852 s] Soil raw 1/2/3: 1025 / 1127 / 1695 | Tank: 2.3 cm (98%) | 20.9 C 74% | 3 lux | server OK 0 s ago
+[6915 s] Soil raw 1/2/3: 1032 / 1134 / 1708 | Tank: 2.3 cm (98%) | 20.9 C 74% | 3 lux | server OK 0 s ago
+[6977 s] Soil raw 1/2/3: 1044 / 1132 / 1703 | Tank: 2.3 cm (98%) | 20.9 C 73% | 3 lux | server OK 0 s ago
+[7040 s] Soil raw 1/2/3: 1047 / 1137 / 1716 | Tank: 2.3 cm (98%) | 20.9 C 73% | 3 lux | server OK 0 s ago
+[7103 s] Soil raw 1/2/3: 1041 / 1148 / 1710 | Tank: 2.3 cm (98%) | 20.9 C 73% | 3 lux | server OK 0 s ago
+[7165 s] Soil raw 1/2/3: 1036 / 1138 / 1715 | Tank: 2.3 cm (98%) | 20.9 C 74% | 3 lux | server OK 0 s ago
+[7228 s] Soil raw 1/2/3: 1048 / 1158 / 1726 | Tank: 2.3 cm (98%) | 20.9 C 74% | 3 lux | server OK 0 s ago
+[7290 s] Soil raw 1/2/3: 1071 / 1154 / 1725 | Tank: 2.3 cm (98%) | 20.9 C 73% | 3 lux | server OK 0 s ago
+[7353 s] Soil raw 1/2/3: 1067 / 1149 / 1719 | Tank: 2.3 cm (97%) | 20.9 C 73% | 3 lux | server OK 0 s ago
+[7415 s] Soil raw 1/2/3: 1076 / 1164 / 1729 | Tank: 2.3 cm (97%) | 20.9 C 73% | 3 lux | server OK 0 s ago
+[7478 s] Soil raw 1/2/3: 1085 / 1164 / 1734 | Tank: 2.3 cm (97%) | 20.9 C 73% | 3 lux | server OK 0 s ago
+[7541 s] Soil raw 1/2/3: 1088 / 1161 / 1736 | Tank: 2.3 cm (97%) | 20.9 C 72% | 3 lux | server OK 0 s ago
+[7603 s] Soil raw 1/2/3: 1079 / 1166 / 1734 | Tank: 2.3 cm (98%) | 20.9 C 72% | 3 lux | server OK 0 s ago
+[7666 s] Soil raw 1/2/3: 1079 / 1171 / 1738 | Tank: 2.3 cm (98%) | 20.9 C 72% | 3 lux | server OK 0 s ago
+[7728 s] Soil raw 1/2/3: 1098 / 1161 / 1747 | Tank: 2.3 cm (98%) | 20.9 C 72% | 3 lux | server OK 0 s ago
+[7791 s] Soil raw 1/2/3: 1131 / 1167 / 1747 | Tank: 2.3 cm (98%) | 20.9 C 73% | 3 lux | server OK 0 s ago
+[7853 s] Soil raw 1/2/3: 1164 / 1162 / 1746 | Tank: 2.3 cm (98%) | 20.9 C 73% | 3 lux | server OK 0 s ago
+[7916 s] Soil raw 1/2/3: 1163 / 1162 / 1747 | Tank: 2.3 cm (98%) | 20.9 C 73% | 3 lux | server OK 0 s ago
+[7978 s] Soil raw 1/2/3: 1181 / 1159 / 1753 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[8041 s] Soil raw 1/2/3: 1185 / 1163 / 1749 | Tank: 2.3 cm (98%) | 20.9 C 73% | 3 lux | server OK 0 s ago
+[8104 s] Soil raw 1/2/3: 1195 / 1154 / 1760 | Tank: 2.3 cm (98%) | 20.9 C 73% | 3 lux | server OK 0 s ago
+[8166 s] Soil raw 1/2/3: 1203 / 1153 / 1763 | Tank: 2.3 cm (98%) | 20.9 C 74% | 3 lux | server OK 0 s ago
+[8229 s] Soil raw 1/2/3: 1200 / 1165 / 1760 | Tank: 2.3 cm (98%) | 20.8 C 74% | 3 lux | server OK 0 s ago
+[8292 s] Soil raw 1/2/3: 1188 / 1151 / 1770 | Tank: 2.3 cm (98%) | 20.9 C 74% | 3 lux | server OK 0 s ago
+[8357 s] Soil raw 1/2/3: 1208 / 1154 / 1772 | Tank: 2.3 cm (98%) | 20.9 C 74% | 3 lux | server OK 0 s ago
+[8420 s] Soil raw 1/2/3: 1205 / 1151 / 1768 | Tank: 2.3 cm (98%) | 20.8 C 74% | 3 lux | server OK 0 s ago
+[8482 s] Soil raw 1/2/3: 1206 / 1154 / 1776 | Tank: 2.3 cm (98%) | 20.8 C 74% | 3 lux | server OK 0 s ago
+[8545 s] Soil raw 1/2/3: 1192 / 1176 / 1777 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[8607 s] Soil raw 1/2/3: 1190 / 1173 / 1777 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[8670 s] Soil raw 1/2/3: 1207 / 1158 / 1780 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[8732 s] Soil raw 1/2/3: 1210 / 1167 / 1787 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[8795 s] Soil raw 1/2/3: 1216 / 1169 / 1786 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[8858 s] Soil raw 1/2/3: 1214 / 1167 / 1788 | Tank: 2.3 cm (97%) | 20.8 C 74% | 3 lux | server OK 0 s ago
+[8920 s] Soil raw 1/2/3: 1217 / 1182 / 1782 | Tank: 2.3 cm (97%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[8983 s] Soil raw 1/2/3: 1220 / 1184 / 1791 | Tank: 2.3 cm (97%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9045 s] Soil raw 1/2/3: 1226 / 1181 / 1792 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9108 s] Soil raw 1/2/3: 1219 / 1184 / 1792 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9171 s] Soil raw 1/2/3: 1228 / 1179 / 1796 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9233 s] Soil raw 1/2/3: 1221 / 1181 / 1797 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9296 s] Soil raw 1/2/3: 1216 / 1175 / 1803 | Tank: 2.3 cm (97%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9358 s] Soil raw 1/2/3: 1224 / 1174 / 1807 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9421 s] Soil raw 1/2/3: 1224 / 1181 / 1815 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9483 s] Soil raw 1/2/3: 1223 / 1193 / 1813 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9546 s] Soil raw 1/2/3: 1221 / 1181 / 1808 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9609 s] Soil raw 1/2/3: 1221 / 1199 / 1817 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9671 s] Soil raw 1/2/3: 1222 / 1192 / 1818 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9734 s] Soil raw 1/2/3: 1217 / 1187 / 1822 | Tank: 2.3 cm (98%) | 20.8 C 72% | 3 lux | server OK 0 s ago
+[9797 s] Soil raw 1/2/3: 1215 / 1214 / 1822 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9859 s] Soil raw 1/2/3: 1216 / 1209 / 1815 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9922 s] Soil raw 1/2/3: 1215 / 1257 / 1833 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[9984 s] Soil raw 1/2/3: 1215 / 1280 / 1839 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[10047 s] Soil raw 1/2/3: 1214 / 1293 / 1851 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[10110 s] Soil raw 1/2/3: 1213 / 1260 / 1837 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[10172 s] Soil raw 1/2/3: 1217 / 1278 / 1840 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[10235 s] Soil raw 1/2/3: 1217 / 1270 / 1847 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[10297 s] Soil raw 1/2/3: 1214 / 1262 / 1851 | Tank: 2.3 cm (97%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[10360 s] Soil raw 1/2/3: 1217 / 1249 / 1843 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[10423 s] Soil raw 1/2/3: 1212 / 1274 / 1850 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[10485 s] Soil raw 1/2/3: 1209 / 1282 / 1850 | Tank: 2.3 cm (98%) | 20.7 C 73% | 3 lux | server OK 0 s ago
+[10548 s] Soil raw 1/2/3: 1210 / 1287 / 1859 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[10610 s] Soil raw 1/2/3: 1211 / 1284 / 1857 | Tank: 2.3 cm (98%) | 20.7 C 73% | 3 lux | server OK 0 s ago
+[10673 s] Soil raw 1/2/3: 1214 / 1321 / 1869 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[10736 s] Soil raw 1/2/3: 1210 / 1300 / 1862 | Tank: 2.3 cm (98%) | 20.7 C 73% | 3 lux | server OK 0 s ago
+[10798 s] Soil raw 1/2/3: 1213 / 1308 / 1870 | Tank: 2.3 cm (98%) | 20.8 C 72% | 3 lux | server OK 0 s ago
+[10861 s] Soil raw 1/2/3: 1206 / 1320 / 1867 | Tank: 2.3 cm (98%) | 20.8 C 72% | 3 lux | server OK 0 s ago
+[10924 s] Soil raw 1/2/3: 1211 / 1321 / 1869 | Tank: 2.3 cm (98%) | 20.7 C 72% | 3 lux | server OK 0 s ago
+[10990 s] Soil raw 1/2/3: 1208 / 1324 / 1873 | Tank: 2.3 cm (98%) | 20.8 C 72% | 3 lux | server OK 0 s ago
+[11053 s] Soil raw 1/2/3: 1209 / 1318 / 1871 | Tank: 2.3 cm (98%) | 20.8 C 72% | 3 lux | server OK 0 s ago
+[11115 s] Soil raw 1/2/3: 1210 / 1325 / 1876 | Tank: 2.3 cm (98%) | 20.7 C 72% | 3 lux | server OK 0 s ago
+[11178 s] Soil raw 1/2/3: 1207 / 1312 / 1876 | Tank: 2.3 cm (98%) | 20.7 C 73% | 0 lux | server OK 0 s ago
+[11240 s] Soil raw 1/2/3: 1208 / 1306 / 1877 | Tank: 2.3 cm (98%) | 20.7 C 72% | 3 lux | server OK 0 s ago
+[11303 s] Soil raw 1/2/3: 1211 / 1314 / 1883 | Tank: 2.3 cm (98%) | 20.7 C 72% | 3 lux | server OK 0 s ago
+[11366 s] Soil raw 1/2/3: 1208 / 1309 / 1893 | Tank: 2.3 cm (98%) | 20.7 C 72% | 3 lux | server OK 0 s ago
+[11428 s] Soil raw 1/2/3: 1206 / 1328 / 1890 | Tank: 2.3 cm (98%) | 20.7 C 73% | 3 lux | server OK 0 s ago
+[11491 s] Soil raw 1/2/3: 1208 / 1321 / 1883 | Tank: 2.3 cm (98%) | 20.7 C 73% | 3 lux | server OK 0 s ago
+[11553 s] Soil raw 1/2/3: 1207 / 1326 / 1885 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[11616 s] Soil raw 1/2/3: 1202 / 1325 / 1889 | Tank: 2.3 cm (98%) | 20.8 C 72% | 2 lux | server OK 0 s ago
+[11679 s] Soil raw 1/2/3: 1202 / 1309 / 1896 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[11741 s] Soil raw 1/2/3: 1208 / 1321 / 1900 | Tank: 2.3 cm (98%) | 20.8 C 73% | 3 lux | server OK 0 s ago
+[11804 s] Soil raw 1/2/3: 1209 / 1326 / 1906 | Tank: 2.3 cm (98%) | 20.8 C 73% | 12 lux | server OK 0 s ago
+[11867 s] Soil raw 1/2/3: 1205 / 1326 / 1899 | Tank: 2.3 cm (97%) | 20.8 C 73% | 12 lux | server OK 0 s ago
+[11929 s] Soil raw 1/2/3: 1205 / 1323 / 1897 | Tank: 2.3 cm (98%) | 20.8 C 72% | 12 lux | server OK 0 s ago
+[11992 s] Soil raw 1/2/3: 1205 / 1326 / 1907 | Tank: 2.3 cm (98%) | 20.9 C 72% | 12 lux | server OK 0 s ago
+[12054 s] Soil raw 1/2/3: 1201 / 1283 / 1892 | Tank: 2.3 cm (98%) | 20.9 C 72% | 11 lux | server OK 0 s ago
+[12117 s] Soil raw 1/2/3: 1207 / 1285 / 1892 | Tank: 2.3 cm (98%) | 20.9 C 72% | 11 lux | server OK 0 s ago
+Pump 1 ON for 30 s
+[12128 s] Soil raw 1/2/3: 1204 / 1381 / 1944 | Tank: no echo | 20.9 C 72% | 12 lux | server OK 0 s ago | pump 1 ON 10/30 s
+[12138 s] Soil raw 1/2/3: 1200 / 1241 / 1950 | Tank: 2.3 cm (98%) | 20.9 C 72% | 12 lux | server OK 0 s ago | pump 1 ON 21/30 s
+Pump 1 done
+Reported 1 finished pump run
+[12149 s] Soil raw 1/2/3: 1199 / 1229 / 1945 | Tank: 4.3 cm (0%) | 21.0 C 72% | 11 lux | server OK 0 s ago
+[12212 s] Soil raw 1/2/3: 1193 / 1189 / 1857 | Tank: 4.3 cm (0%) | 21.0 C 72% | 12 lux | server OK 0 s ago
+[12274 s] Soil raw 1/2/3: 1200 / 1187 / 1857 | Tank: 3.0 cm (48%) | 21.0 C 71% | 12 lux | server OK 0 s ago
+[12337 s] Soil raw 1/2/3: 1199 / 1202 / 1870 | Tank: 2.3 cm (98%) | 21.0 C 71% | 12 lux | server OK 0 s ago
+Pump 1 ON for 30 s
+[12348 s] Soil raw 1/2/3: 1208 / 1265 / 1938 | Tank: 3.0 cm (48%) | 21.0 C 71% | 12 lux | server OK 0 s ago | pump 1 ON 10/30 s
+[12358 s] Soil raw 1/2/3: 1210 / 1342 / 1967 | Tank: 2.3 cm (98%) | 21.0 C 71% | 12 lux | server OK 0 s ago | pump 1 ON 21/30 s
+Pump 1 done
+Reported 1 finished pump run
+[12369 s] Soil raw 1/2/3: 1210 / 1358 / 1968 | Tank: 3.3 cm (24%) | 21.0 C 71% | 12 lux | server OK 0 s ago
+[12432 s] Soil raw 1/2/3: 1188 / 1278 / 1877 | Tank: 2.3 cm (97%) | 21.0 C 71% | 12 lux | server OK 0 s ago
+[12494 s] Soil raw 1/2/3: 1195 / 1276 / 1881 | Tank: 2.3 cm (97%) | 21.0 C 71% | 11 lux | server OK 0 s ago
+Pump 1 ON for 30 s
+[12505 s] Soil raw 1/2/3: 1211 / 1230 / 1927 | Tank: no echo | 21.0 C 71% | 11 lux | server OK 0 s ago | pump 1 ON 10/30 s
+[12516 s] Soil raw 1/2/3: 1211 / 1235 / 1946 | Tank: 3.3 cm (24%) | 21.0 C 71% | 12 lux | server OK 0 s ago | pump 1 ON 21/30 s
+Pump 1 done
+Reported 1 finished pump run
+[12526 s] Soil raw 1/2/3: 1212 / 1255 / 1946 | Tank: 2.7 cm (72%) | 21.0 C 71% | 11 lux | server OK 0 s ago
+[12589 s] Soil raw 1/2/3: 1188 / 1182 / 1845 | Tank: 2.3 cm (98%) | 21.0 C 71% | 11 lux | server OK 0 s ago
+Pump 1 ON for 30 s
+[12600 s] Soil raw 1/2/3: 1212 / 1222 / 1912 | Tank: no echo | 21.1 C 71% | 12 lux | server OK 0 s ago | pump 1 ON 10/30 s
+[12611 s] Soil raw 1/2/3: 1218 / 1388 / 1961 | Tank: 3.3 cm (24%) | 21.1 C 71% | 12 lux | server OK 0 s ago | pump 1 ON 21/30 s
+Pump 1 done
+Reported 1 finished pump run
+[12621 s] Soil raw 1/2/3: 1212 / 1317 / 1940 | Tank: 3.0 cm (48%) | 21.1 C 71% | 11 lux | server OK 0 s ago
+[12684 s] Soil raw 1/2/3: 1180 / 1213 / 1841 | Tank: 2.3 cm (98%) | 21.1 C 71% | 11 lux | server OK 0 s ago
+[12747 s] Soil raw 1/2/3: 1188 / 1228 / 1862 | Tank: 2.3 cm (98%) | 21.1 C 71% | 11 lux | server OK 0 s ago
+Pump 2 ON for 30 s
+[12757 s] Soil raw 1/2/3: 1210 / 1282 / 1906 | Tank: 2.3 cm (98%) | 21.1 C 71% | 11 lux | server OK 0 s ago | pump 2 ON 10/30 s
+[12768 s] Soil raw 1/2/3: 1218 / 1287 / 1929 | Tank: 2.6 cm (73%) | 21.2 C 71% | 11 lux | server OK 0 s ago | pump 2 ON 21/30 s
+Pump 2 done
+Reported 1 finished pump run
+[12778 s] Soil raw 1/2/3: 1216 / 1327 / 1954 | Tank: 3.9 cm (0%) | 21.1 C 71% | 11 lux | server OK 0 s ago
+[12841 s] Soil raw 1/2/3: 1175 / 1110 / 1854 | Tank: 2.3 cm (97%) | 21.2 C 71% | 12 lux | server OK 0 s ago
+[12904 s] Soil raw 1/2/3: 1182 / 1127 / 1857 | Tank: 2.3 cm (98%) | 21.2 C 71% | 10 lux | server OK 0 s ago
+Pump 2 ON for 30 s
+[12914 s] Soil raw 1/2/3: 1209 / 1172 / 1913 | Tank: 2.6 cm (73%) | 21.2 C 71% | 10 lux | server OK 0 s ago | pump 2 ON 10/30 s
+[12925 s] Soil raw 1/2/3: 1218 / 1180 / 1925 | Tank: 2.3 cm (97%) | 21.2 C 71% | 10 lux | server OK 0 s ago | pump 2 ON 21/30 s
+Pump 2 done
+Reported 1 finished pump run
+[12935 s] Soil raw 1/2/3: 1221 / 1188 / 1942 | Tank: 3.9 cm (0%) | 21.2 C 71% | 10 lux | server OK 0 s ago
+[12998 s] Soil raw 1/2/3: 1174 / 1089 / 1835 | Tank: 4.9 cm (0%) | 21.2 C 71% | 12 lux | server OK 0 s ago
+[13061 s] Soil raw 1/2/3: 1176 / 1105 / 1848 | Tank: 3.9 cm (0%) | 21.2 C 71% | 11 lux | server OK 0 s ago
+[13123 s] Soil raw 1/2/3: 1187 / 1101 / 1856 | Tank: 3.9 cm (0%) | 21.2 C 71% | 11 lux | server OK 0 s ago
+[13186 s] Soil raw 1/2/3: 1185 / 1116 / 1865 | Tank: 3.9 cm (0%) | 21.2 C 71% | 12 lux | server OK 0 s ago
+[13249 s] Soil raw 1/2/3: 1191 / 1103 / 1832 | Tank: 2.3 cm (97%) | 21.3 C 71% | 11 lux | server OK 0 s ago
+[13311 s] Soil raw 1/2/3: 1189 / 1110 / 1857 | Tank: 2.3 cm (98%) | 21.3 C 71% | 12 lux | server OK 0 s ago
+Pump 2 ON for 30 s
+[13322 s] Soil raw 1/2/3: 1206 / 1148 / 1916 | Tank: 2.7 cm (73%) | 21.3 C 71% | 12 lux | server OK 0 s ago | pump 2 ON 10/30 s
+[13332 s] Soil raw 1/2/3: 1219 / 1160 / 1932 | Tank: no echo | 21.3 C 71% | 12 lux | server OK 0 s ago | pump 2 ON 21/30 s
+Pump 2 done
+Reported 1 finished pump run
+[13343 s] Soil raw 1/2/3: 1226 / 1187 / 1947 | Tank: 3.0 cm (48%) | 21.3 C 71% | 11 lux | server OK 0 s ago
+[13405 s] Soil raw 1/2/3: 1184 / 1082 / 1841 | Tank: 3.3 cm (23%) | 21.3 C 71% | 12 lux | server OK 0 s ago
+[13468 s] Soil raw 1/2/3: 1185 / 1099 / 1852 | Tank: 2.3 cm (98%) | 21.4 C 71% | 11 lux | server OK 0 s ago
+Pump 2 ON for 30 s
+[13478 s] Soil raw 1/2/3: 1212 / 1150 / 1920 | Tank: 2.7 cm (73%) | 21.4 C 71% | 11 lux | server OK 0 s ago | pump 2 ON 10/30 s
+[13489 s] Soil raw 1/2/3: 1231 / 1176 / 1941 | Tank: 2.7 cm (73%) | 21.4 C 71% | 11 lux | server OK 0 s ago | pump 2 ON 21/30 s
+Pump 2 done
+Reported 1 finished pump run
+[13500 s] Soil raw 1/2/3: 1232 / 1187 / 1954 | Tank: 3.0 cm (48%) | 21.4 C 71% | 12 lux | server OK 0 s ago
+[13562 s] Soil raw 1/2/3: 1177 / 1075 / 1850 | Tank: 2.3 cm (98%) | 21.4 C 71% | 11 lux | server OK 0 s ago
+Pump 3 ON for 30 s
+[13573 s] Soil raw 1/2/3: 1222 / 1149 / 1927 | Tank: no echo | 21.4 C 71% | 12 lux | server OK 0 s ago | pump 3 ON 10/30 s
+[13583 s] Soil raw 1/2/3: 1237 / 1185 / 1952 | Tank: 3.0 cm (48%) | 21.4 C 71% | 12 lux | server OK 0 s ago | pump 3 ON 21/30 s
+Pump 3 done
+Reported 1 finished pump run
+[13594 s] Soil raw 1/2/3: 1236 / 1190 / 1960 | Tank: 2.3 cm (98%) | 21.4 C 71% | 12 lux | server OK 0 s ago
+[13657 s] Soil raw 1/2/3: 1177 / 1094 / 1853 | Tank: 3.6 cm (0%) | 21.4 C 71% | 12 lux | server OK 0 s ago
+Pump 3 NOT started: tank level is critically low
+Reported 1 finished pump run
+[13660 s] Soil raw 1/2/3: 1228 / 1171 / 1839 | Tank: 2.3 cm (98%) | 21.4 C 71% | 12 lux | server OK 0 s ago
+[13722 s] Soil raw 1/2/3: 1174 / 1091 / 1855 | Tank: 2.3 cm (98%) | 21.3 C 70% | 11 lux | server OK 0 s ago
+Pump 3 ON for 30 s
+[13733 s] Soil raw 1/2/3: 1223 / 1145 / 1927 | Tank: 2.7 cm (73%) | 21.4 C 70% | 12 lux | server OK 0 s ago | pump 3 ON 10/30 s
+[13744 s] Soil raw 1/2/3: 1233 / 1185 / 1960 | Tank: 2.7 cm (73%) | 21.4 C 70% | 12 lux | server OK 0 s ago | pump 3 ON 21/30 s
+Pump 3 done
+Reported 1 finished pump run
+[13754 s] Soil raw 1/2/3: 1235 / 1204 / 1961 | Tank: 3.0 cm (48%) | 21.4 C 70% | 12 lux | server OK 0 s ago
+[13817 s] Soil raw 1/2/3: 1175 / 1081 / 1864 | Tank: 2.3 cm (98%) | 21.3 C 70% | 12 lux | server OK 0 s ago
+Pump 3 ON for 30 s
+[13828 s] Soil raw 1/2/3: 1219 / 1152 / 1926 | Tank: 2.7 cm (73%) | 21.3 C 70% | 12 lux | server OK 0 s ago | pump 3 ON 10/30 s
+[13838 s] Soil raw 1/2/3: 1234 / 1197 / 1957 | Tank: no echo | 21.3 C 70% | 12 lux | server OK 0 s ago | pump 3 ON 21/30 s
+Pump 3 done
+Reported 1 finished pump run
+[13852 s] Soil raw 1/2/3: 1236 / 1214 / 1954 | Tank: 3.0 cm (48%) | 21.4 C 70% | 11 lux | server OK 0 s ago
+[13914 s] Soil raw 1/2/3: 1172 / 1092 / 1859 | Tank: 2.3 cm (98%) | 21.3 C 70% | 12 lux | server OK 0 s ago
+[13977 s] Soil raw 1/2/3: 1177 / 1089 / 1859 | Tank: 2.3 cm (98%) | 21.3 C 71% | 12 lux | server OK 0 s ago
+[14039 s] Soil raw 1/2/3: 1184 / 1102 / 1878 | Tank: 2.3 cm (98%) | 21.3 C 71% | 12 lux | server OK 0 s ago
+[14102 s] Soil raw 1/2/3: 1182 / 1114 / 1877 | Tank: 2.3 cm (98%) | 21.3 C 72% | 12 lux | server OK 0 s ago
+[14165 s] Soil raw 1/2/3: 1185 / 1111 / 1883 | Tank: 2.3 cm (98%) | 21.3 C 72% | 12 lux | server OK 0 s ago
+[14227 s] Soil raw 1/2/3: 1185 / 1123 / 1890 | Tank: 2.3 cm (98%) | 21.3 C 72% | 12 lux | server OK 0 s ago
+[14290 s] Soil raw 1/2/3: 1184 / 1120 / 1906 | Tank: 2.3 cm (98%) | 21.3 C 73% | 12 lux | server OK 0 s ago
+[14352 s] Soil raw 1/2/3: 1185 / 1121 / 1912 | Tank: 2.3 cm (98%) | 21.3 C 72% | 12 lux | server OK 0 s ago
