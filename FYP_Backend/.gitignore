@@ -1,0 +1,10 @@
+# Private settings: the Gemini key and passwords. Never commit.
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Local results
+gemini_check_result.txt
