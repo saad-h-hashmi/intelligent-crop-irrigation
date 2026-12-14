@@ -1,0 +1,20 @@
+# Private settings: never commit these
+.env
+secrets.h
+gemini_check_result.txt
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node / website builds
+node_modules/
+dist/
+dist-demo/
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
